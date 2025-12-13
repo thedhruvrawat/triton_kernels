@@ -1,0 +1,13 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="triton_ops",
+    version="0.1.0",
+    packages=find_packages(),
+    install_requires=[
+        "torch",
+        "triton",
+    ],
+    author="Dhruv",
+    description="A collection of Triton ML primitives",
+)
